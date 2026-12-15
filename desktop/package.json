@@ -1,0 +1,26 @@
+{
+  "name": "learnlinkc-desktop",
+  "version": "1.0.0",
+  "description": "LearnLinkc Desktop App (Electron)",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "electron-dev .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "electron-squirrel-startup": "^1.1.0"
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4",
+    "electron-dev": "^1.0.1"
+  },
+  "build": {
+    "appId": "com.learnlinkc.desktop",
+    "productName": "LearnLinkc",
+    "files": [
+      "src/**/*",
+      "node_modules/**/*"
+    ]
+  }
+}

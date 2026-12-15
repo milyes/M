@@ -1,0 +1,26 @@
+{
+  "name": "learnlinkc-monorepo",
+  "version": "1.0.0",
+  "description": "LearnLinkc - Multi-platform Educational Platform",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "mobile",
+    "desktop"
+  ],
+  "scripts": {
+    "install-all": "yarn install",
+    "dev": "yarn workspaces foreach -p run dev",
+    "build": "yarn workspaces foreach run build",
+    "test": "yarn workspaces foreach run test",
+    "lint": "yarn workspaces foreach run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "yarn": ">=3.6.0"
+  }
+}

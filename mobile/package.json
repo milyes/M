@@ -1,0 +1,23 @@
+{
+  "name": "learnlinkc-mobile",
+  "version": "1.0.0",
+  "description": "LearnLinkc Mobile App (React Native)",
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "dev": "expo start",
+    "build": "eas build",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.72.0",
+    "expo": "^50.0.0",
+    "expo-router": "^2.0.0",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0"
+  }
+}

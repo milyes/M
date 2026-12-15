@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.prod.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Docker
+.dockerignore
+
+# Mobile
+.expo/
+.expo-shared/
+
+# Desktop
+dist_electron/
+out/
+
+# Database
+*.db
+*.sqlite
+postgres_data/
+
+# Misc
+.cache/
+temp/
+tmp/
