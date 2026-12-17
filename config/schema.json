@@ -1,0 +1,26 @@
+{
+  "project": {
+    "name": "ProjectM",
+    "version": "1.0.0",
+    "architecture": "zero-trust-native",
+    "modules": {
+      "core": {
+        "description": "Logique métier centrale",
+        "type": "module",
+        "dependencies": []
+      },
+      "auth": {
+        "description": "Authentification et autorisation",
+        "type": "security",
+        "algorithm": "native-crypto"
+      },
+      "events": {
+        "description": "Système événementiel",
+        "type": "event-bus",
+        "pattern": "pub-sub"
+      }
+    },
+    "ports": ["8080", "8443"],
+    "environment": "production"
+  }
+}

@@ -19,3 +19,4 @@ git clone https://github.com/milyes/LearnLinkc.git
 cd LearnLinkc
 
 # Lance le projet (si besoin de config spéciale, précise ici)
+# Z-CORE M
